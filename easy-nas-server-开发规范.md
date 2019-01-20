@@ -6,7 +6,7 @@
 1. 函数的返回值不能有null，如果需要表示可选，用Optional代替
 1. Optional只能用于函数的返回值
 1. 可以为null的参数用javax.annotation.Nullable注解标记
-1. 不可以为null的参数用lombok.NonNull注解标记
+1. 不可以为null的参数用lombok.NonNull注解标记(如果已经有注解表示不为空，可以不用添加，如@RequestBody)
     - 和上一条一起保证了，所有引用类型参数都有一个是否可以为空的注解
 1. 尽量用Immutable collection
 1. 尽量少用变量，尽量把变量的类型设为final var(可以在Live Templates中自定义）
