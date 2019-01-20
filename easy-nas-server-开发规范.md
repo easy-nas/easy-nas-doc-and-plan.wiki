@@ -7,4 +7,4 @@
 1. Optional只能用于函数的返回值
 1. 非private函数的参数，需要加上@NotNull注解，也不能为Optional，需要为null用重载代替
 1. 尽量用Immutable collection
-1. 
+1. 尽量少用变量，尽量把变量的类型设为final var
