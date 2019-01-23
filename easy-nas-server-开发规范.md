@@ -4,7 +4,9 @@
 
 1. 在Intellij中，安装 Alibaba Java Coding Guidelines 插件，不许有warning 或 error，一下warning可以忽略
     - Unstable API Usage
-    - util包中的 public方法，暂时没人用也可以保留
+    - util包中的 public方法：
+        - 没人用也可以保留，但是要写清楚注释
+        - 访问权限不需要设置最小
 1. 函数的返回值不能有null，如果需要表示可选，用Optional代替
 1. Optional只能用于函数的返回值
 1. 可以为null的参数用javax.annotation.Nullable注解标记
