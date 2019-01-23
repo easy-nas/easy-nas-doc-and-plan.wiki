@@ -2,7 +2,7 @@
 
 ### 有点乱 想到哪写哪
 
-1. 在Intellij中，安装 Alibaba Java Coding Guidelines 插件，不许有warning 或 error，一下warning可以忽略
+1. 在Intellij中，安装 Alibaba Java Coding Guidelines 插件，不许有warning 或 error。以下warning可以忽略：
     - Unstable API Usage
     - util包中的 public方法：
         - 没人用也可以保留，但是要写清楚注释
