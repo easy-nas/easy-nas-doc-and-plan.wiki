@@ -15,4 +15,5 @@
     - @Override的方法 根据super来
 1. 尽量用Immutable collection
 1. 禁止使用变量，自定义类中的属性也应当为常量，可以使用建造者模式（Builder Pattern）
+    - @Override的方法 根据super来
 1. 尽量把变量的类型设为final var(可以在Live Templates中自定义）
