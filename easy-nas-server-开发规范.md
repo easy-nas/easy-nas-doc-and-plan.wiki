@@ -14,6 +14,7 @@
     - 和上一条一起保证了，所有引用类型参数都有一个是否可以为空的注解
     - @Override的方法 根据super来
 1. 尽量用Immutable collection
-1. 禁止使用变量，自定义类中的属性也应当为常量，可以使用建造者模式（Builder Pattern）
+1. 禁止使用变量，自定义类中的属性也应当尽量为常量，可以使用建造者模式（Builder Pattern）
     - @Override的方法 根据super来
+    - 自定义类中，实在不能用常量，可以使用变量
 1. 尽量把变量的类型设为final var(可以在Live Templates中自定义）
