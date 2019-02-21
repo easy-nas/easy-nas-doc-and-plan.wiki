@@ -14,6 +14,8 @@
     - 和上一条一起保证了，所有引用类型参数都有一个是否可以为空的注解
     - @Override的方法 根据super来
 1. 尽量用Immutable collection
+1. 所有的参数中的集合，均视为Immutable collection
+1. 所有返回值中的集合，均需要转变为Immutable collection
 1. 禁止使用变量，自定义类中的属性也应当尽量为常量，可以使用建造者模式（Builder Pattern）
     - @Override的方法 根据super来
     - 自定义类中，实在不能用常量，可以使用变量
